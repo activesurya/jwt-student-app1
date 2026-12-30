@@ -1,0 +1,78 @@
+Uploading jwt-student-app1 project into GitHub.com:
+-----------------------------------------------------------
+D:\16-28-11-2026 FDP Internet Programming\jwt-student-app1>
+git init
+git add .
+git status
+git commit -m "first commit-upload entire project into github"
+git config --global user.email "activesurya@gmail.com"
+git config --global user.name "activesurya"
+git remote add origin https://github.com/activesurya/jwt-student-app1.git
+git push origin master
+
+Deploying backend into render.com:
+----------------------------------------
+Click on Start For Free
+Click on New Link -> select Static Site-> select public Git Repository tab
+In the text field https://github.com/activesurya/jwt-student-app1.git
+click on Connect
+Name:jwt-student-app2
+Branch:master
+Root Direcrory:backend/
+Build Command:npm start
+Publish Directory:backend/dist
+Click on Deploy Static Site
+
+Imp Note: to get the out application render url
+Click Dashboard-> select service name jwt-student-app2
+https://jwt-student-app2.onrender.com
+
+Deploying frontend into vercel.com:
+----------------------------------------
+Before deploying frontend into vercel, the backend deployed URL in render must be updated frontend/src/App.jsx
+// const API = "http://localhost:5000/api";
+const API = "https://jwt-student-app2.onrender.com";
+open command prompt in 
+jwt-student-app1>
+git add .
+git commit -m "updated backend render url in App.jsx file of frontend project"
+git push origin master
+
+Now deploy frontend in vercel.
+
+open browser and visit vercel.com
+Click New Project->
+Import Git Repository:https://github.com/activesurya/jwt-student-app1.git
+Click on Deploy
+In the New Project Screen
+Project name:jwt-student-app1-frontend
+Root Directory:frontend
+Build Command:npm run build
+Output directory:dist
+Install Command:npm install
+click on Deploy
+
+A 6 digit verification code comes to out emailid
+click on Send Code
+open our email account, vercel mail comes, copy security code
+enter in vercel
+click on Continue to project
+copy url from Domains which looks like this https://jwt-student-app1-frontend.vercel.app/
+
+Goto backend folder in our system, in the server.js 
+const app = express();
+ 
+app.use(cors({
+    origin: "https://jwt-student-app1-frontend.vercel.app/"
+}));
+app.use(express.json());
+
+again goto command prompt in 
+jwt-student-app1>
+git add .
+git commit -m "updated frontend vercel url in backend/server.js file"
+git push origin master
+
+
+
+
