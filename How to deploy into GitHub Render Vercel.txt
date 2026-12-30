@@ -13,15 +13,17 @@ git push origin master
 Deploying backend into render.com:
 ----------------------------------------
 Click on Start For Free
-Click on New Link -> select Static Site-> select public Git Repository tab
+Click on New Link -> select Web Service-> select public Git Repository tab
 In the text field https://github.com/activesurya/jwt-student-app1.git
 click on Connect
 Name:jwt-student-app2
+Language:Node
 Branch:master
 Root Direcrory:backend/
-Build Command:npm start
-Publish Directory:backend/dist
-Click on Deploy Static Site
+Build Command:npm install
+Start Command: npm start
+Compute $0/month
+Click on Deploy web service
 
 Imp Note: to get the out application render url
 Click Dashboard-> select service name jwt-student-app2
@@ -31,7 +33,7 @@ Deploying frontend into vercel.com:
 ----------------------------------------
 Before deploying frontend into vercel, the backend deployed URL in render must be updated frontend/src/App.jsx
 // const API = "http://localhost:5000/api";
-const API = "https://jwt-student-app2.onrender.com";
+const API = "https://jwt-student-app2.onrender.com/api";
 open command prompt in 
 jwt-student-app1>
 git add .
