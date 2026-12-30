@@ -1,0 +1,32 @@
+https://jwt-student-app.onrender.com
+https://jwt-student-app-five.vercel.app/
+
+git - is a local source code repository
+github - is a remote source code repository
+render - is a runtime engine for backend appls like node runtime environment/spring boot/python django rest api/flask etc 
+vercel - is a runtime engine for front end appls like react/angular/vue etc
+
+setup git in our project
+push the project into github
+login into render and deploy our backend project
+login into vercel and deploy our frontend project
+
+setup git in our project
+--------------------------
+open github.com in browser
+signin with your google account
+
+
+\jwt-student-app
+steps in command prompt:
+1. git init
+2. git add .
+3. git commit -m "msg"
+4. git config --global user.email "activesurya@gmail.com"
+5. git config --global user.name "activesurya"
+6. git remote add origin "https://github.com/activesurya/jwt-student-app1.git"
+7. git push origin master
+
+push the project into github
+login into render and deploy our backend project
+login into vercel and deploy our frontend project
